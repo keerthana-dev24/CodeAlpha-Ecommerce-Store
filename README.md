@@ -1,4 +1,4 @@
-# 🛍️ ShopEase – E-Commerce Shopping Website
+#  ShopEase – E-Commerce Shopping Website
 
 ### Find Your Style. Love Your Price.
 
@@ -6,13 +6,13 @@ ShopEase is a modern and interactive E-Commerce Shopping Website developed as pa
 
 The platform provides a complete online shopping experience, allowing users to explore products, compare prices, manage their shopping carts, create accounts, and complete a demo ordering process through an interactive user interface.
 
-## 🚀 Project Overview
+##  Project Overview
 
 ShopEase is designed to demonstrate the overall workflow of an e-commerce application, starting from user registration and login to product selection, checkout, and order confirmation.
 
 The website combines an attractive frontend design with interactive shopping features and backend development concepts.
 
-## ✨ Key Features
+## Key Features
 
 ### 1. Modern Homepage
 - Attractive gradient-based homepage.
@@ -59,13 +59,13 @@ The website combines an attractive frontend design with interactive shopping fea
 - Unique order confirmation ID.
 - Order history and demo tracking status.
 
-## 🔄 Complete Customer Journey
+##  Complete Customer Journey
 
 The website demonstrates the following end-to-end shopping workflow:
 
 **User Registration → Login → Explore Products → Search & Filter → Add to Wishlist → Add to Cart → Review Cart → Checkout → Enter Delivery Details → Select Payment Method → Place Order → Order Confirmation → View My Orders**
 
-## 💻 Technologies Used
+##  Technologies Used
 
 - **Frontend:** HTML5, CSS3, JavaScript
 - **Backend:** Node.js, Express.js
@@ -73,7 +73,7 @@ The website demonstrates the following end-to-end shopping workflow:
 - **Version Control:** Git and GitHub
 - **Browser Storage:** LocalStorage (for demo account and order data, where implemented)
 
-## ⚙️ How to Run the Project Locally
+##  How to Run the Project Locally
 
 1. Clone the repository:
 
@@ -105,11 +105,11 @@ The website demonstrates the following end-to-end shopping workflow:
    http://localhost:3000
    ```
 
-## 🎯 Project Objective
+##  Project Objective
 
 The main objective of this project is to gain practical experience in full-stack web development by building an interactive e-commerce application and understanding how frontend components, JavaScript functionality and backend concepts work together.
 
-## 📚 Learning Outcomes
+##  Learning Outcomes
 
 - Improved understanding of frontend development.
 - Practical experience with JavaScript interactions.
@@ -118,7 +118,7 @@ The main objective of this project is to gain practical experience in full-stack
 - Better understanding of e-commerce user journeys.
 - Experience in managing and publishing projects using GitHub.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Database integration for persistent user accounts and orders.
 - Secure server-side authentication.
@@ -126,7 +126,7 @@ The main objective of this project is to gain practical experience in full-stack
 - Real-time order tracking.
 - Administrative dashboard for product and order management.
 
-## 👩‍💻 Developer
+##  Developer
 
 **Keerthana J.**
 
