@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Smart Shopping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="top-strip">
+    ✨ Big deals, brighter prices — discover something you love!
+  </div>
+
+  <header class="navbar">
+    <a class="logo" href="#home">Shop<span>Ease</span><small> .</small></a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#catalogue">Shop</a>
+      <a href="#analytics">Price Insights</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="nav-account-btn" id="open-login" type="button">Login</button>
+      <button class="nav-signup-btn" id="open-signup" type="button">Sign Up</button>
+      <button class="nav-account-btn" id="account-dashboard" type="button" hidden>My Account</button>
+      <a class="cart-link" href="#cart">
+        🛒 My Cart <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="storefront">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="hero-tag">YOUR HAPPY PLACE TO SHOP</span>
+        <h1>Find your style.<br><span>Love your price.</span></h1>
+        <p>
+          Explore the latest electronics, fashion and accessories.
+          Compare prices, discover great deals and shop smarter.
+        </p>
+        <a href="#catalogue" class="hero-btn">Explore Collection <span>→</span></a>
+
+        <div class="hero-points">
+          <span>✓ Smart price analysis</span>
+          <span>✓ Exciting collections</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-circle"></div>
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo- shopping-bags"
+            alt="Shopping bags"
+            onerror="this.style.display='none'"
+          >
+          <div class="hero-emoji">🛍️</div>
+        </div>
+        <div class="floating-card deal-card">
+          <span>🔥 Today's vibe</span>
+          <strong>Shop happy!</strong>
+        </div>
+        <div class="floating-card save-card">
+          <span>💜</span>
+          <strong>Smart choices</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-banner">
+      <div>
+        <span class="promo-label">THE SHOPPING FEST</span>
+        <h2>A little treat, a lot of happiness!</h2>
+        <p>Explore all categories and find your next favourite.</p>
+      </div>
+      <a href="#catalogue">Shop the deals →</a>
+      <div class="promo-decoration">✦</div>
+    </section>
+
+    <section class="category-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">EXPLORE YOUR FAVOURITES</span>
+          <h2>Shop by category</h2>
+        </div>
+        <p>Something special for every mood.</p>
+      </div>
+
+      <div class="category-cards">
+        <a href="#catalogue" class="category-card electronics-card">
+          <div class="category-icon">🎧</div>
+          <div><h3>Electronics</h3><span>Tech you will love →</span></div>
+        </a>
+        <a href="#catalogue" class="category-card fashion-card">
+          <div class="category-icon">👗</div>
+          <div><h3>Fashion</h3><span>Find your own style →</span></div>
+        </a>
+        <a href="#catalogue" class="category-card accessories-card">
+          <div class="category-icon">👜</div>
+          <div><h3>Accessories</h3><span>Complete your look →</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="analytics" id="analytics">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">SHOP SMARTER</span>
+          <h2>Price insights</h2>
+        </div>
+        <p>Compare prices across the products in your results.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card stat-purple">
+          <span class="stat-icon">🏆</span>
+          <p>Lowest price</p>
+          <h3 id="lowest-price">₹0</h3>
+          <small id="lowest-name">-</small>
+        </div>
+        <div class="stat-card stat-pink">
+          <span class="stat-icon">💎</span>
+          <p>Highest price</p>
+          <h3 id="highest-price">₹0</h3>
+          <small id="highest-name">-</small>
+        </div>
+        <div class="stat-card stat-orange">
+          <span class="stat-icon">📊</span>
+          <p>Average price</p>
+          <h3 id="average-price">₹0</h3>
+          <small>Based on filtered products</small>
+        </div>
+        <div class="stat-card stat-blue">
+          <span class="stat-icon">🛍️</span>
+          <p>Products found</p>
+          <h3 id="product-count">0</h3>
+          <small>Matching your filters</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalogue" id="catalogue">
+      <div class="section-heading catalogue-heading">
+        <div>
+          <span class="eyebrow">THE COLLECTION</span>
+          <h2>Find your next favourite</h2>
+        </div>
+        <span class="collection-label">✨ Curated for you</span>
+      </div>
+
+      <div class="filter-panel">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="search" placeholder="Search for products...">
+        </div>
+
+        <select id="category">
+          <option value="all">All Categories</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Fashion">Fashion</option>
+          <option value="Accessories">Accessories</option>
+        </select>
+
+        <input type="number" id="min-price" placeholder="Min ₹">
+        <input type="number" id="max-price" placeholder="Max ₹">
+
+        <select id="sort">
+          <option value="default">Sort by: Featured</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+
+        <button id="reset-filters" class="reset-btn">Reset</button>
+      </div>
+
+      <p class="result-text" id="result-text">Showing products</p>
+
+      <div class="product-grid" id="products-container"></div>
+      <p id="empty-message" class="empty-message" style="display:none;">
+        No products found. Try changing your search or filters.
+      </p>
+    </section>
+
+    <section class="cart-section" id="cart">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">ALMOST YOURS</span>
+          <h2>Your shopping bag 🛒</h2>
+        </div>
+        <p>Review your picks before checkout.</p>
+      </div>
+
+      <div class="cart-layout">
+        <div class="cart-items-panel">
+          <div id="cart-items"></div>
+        </div>
+
+        <div class="cart-summary">
+          <h3>Order summary</h3>
+          <div class="summary-line">
+            <span>Total items</span>
+            <strong id="total-items">0</strong>
+          </div>
+          <div class="summary-line">
+            <span>Subtotal</span>
+            <strong id="subtotal">₹0</strong>
+          </div>
+          <div class="summary-line">
+            <span>Delivery</span>
+            <strong id="delivery">₹0</strong>
+          </div>
+          <div class="summary-total">
+            <span>Grand total</span>
+            <strong id="grand-total">₹0</strong>
+          </div>
+          <button id="checkout-btn" class="checkout-btn">Proceed to Checkout →</button>
+          <p class="secure-note">💜 Happy shopping with ShopEase</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Customer dashboard: shown after a successful demo sign-in. -->
+  <section class="dashboard-page" id="customer-dashboard" hidden>
+    <div class="dashboard-shell">
+      <div class="dashboard-welcome">
+        <div>
+          <span class="eyebrow">YOUR SHOP-EASE SPACE</span>
+          <h1>Hello, <span id="dashboard-user-name">Shopper</span> 👋</h1>
+          <p>Manage your profile, wishlist and shopping activity in one place.</p>
+        </div>
+        <div class="dashboard-top-actions">
+          <button class="outline-btn" id="back-to-store" type="button">← Continue shopping</button>
+          <button class="logout-btn" id="logout-button" type="button">Log out</button>
+        </div>
+      </div>
+
+      <div class="dashboard-stats">
+        <article class="dashboard-stat stat-orders"><span>📦</span><small>Total orders</small><strong id="dashboard-order-count">0</strong></article>
+        <article class="dashboard-stat stat-wishlist"><span>💜</span><small>Wishlist items</small><strong id="dashboard-wishlist-count">0</strong></article>
+        <article class="dashboard-stat stat-spent"><span>🛍️</span><small>Demo order value</small><strong id="dashboard-spent">₹0</strong></article>
+      </div>
+
+      <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+          <div class="dashboard-user-chip"><div class="user-avatar" id="dashboard-avatar">S</div><div><strong id="dashboard-side-name">Shopper</strong><small id="dashboard-side-email">customer@example.com</small></div></div>
+          <button class="dashboard-tab active" data-dashboard-tab="overview" type="button">⌂ <span>Overview</span></button>
+          <button class="dashboard-tab" data-dashboard-tab="orders" type="button">▣ <span>My Orders</span></button>
+          <button class="dashboard-tab" data-dashboard-tab="wishlist" type="button">♡ <span>Wishlist</span></button>
+          <button class="dashboard-tab" data-dashboard-tab="profile" type="button">◉ <span>My Profile</span></button>
+        </aside>
+
+        <div class="dashboard-content">
+          <section class="dashboard-panel active" data-dashboard-panel="overview">
+            <div class="panel-heading"><div><span class="eyebrow">AT A GLANCE</span><h2>Your overview</h2></div><span class="dashboard-pill">✨ Happy shopping</span></div>
+            <div class="dashboard-feature-grid">
+              <button class="dashboard-feature feature-purple" id="dashboard-shop-now" type="button"><span>🛍️</span><strong>Explore products</strong><small>Find something you love</small></button>
+              <button class="dashboard-feature feature-pink" data-open-tab="wishlist" type="button"><span>💜</span><strong>Your wishlist</strong><small>Products saved for later</small></button>
+              <button class="dashboard-feature feature-orange" data-open-tab="orders" type="button"><span>📦</span><strong>Track an order</strong><small>Review your recent purchases</small></button>
+            </div>
+            <div class="recent-orders-block"><div class="panel-heading"><h3>Recent orders</h3><button class="text-action" data-open-tab="orders" type="button">View all →</button></div><div id="dashboard-recent-orders" class="dashboard-order-list"></div></div>
+          </section>
+
+          <section class="dashboard-panel" data-dashboard-panel="orders">
+            <div class="panel-heading"><div><span class="eyebrow">YOUR PURCHASES</span><h2>My orders</h2></div></div>
+            <div id="dashboard-orders" class="dashboard-order-list"></div>
+          </section>
+
+          <section class="dashboard-panel" data-dashboard-panel="wishlist">
+            <div class="panel-heading"><div><span class="eyebrow">SAVED FOR LATER</span><h2>Your wishlist</h2></div></div>
+            <div id="dashboard-wishlist" class="wishlist-grid"></div>
+          </section>
+
+          <section class="dashboard-panel" data-dashboard-panel="profile">
+            <div class="panel-heading"><div><span class="eyebrow">ACCOUNT DETAILS</span><h2>My profile</h2></div></div>
+            <form id="profile-form" class="profile-form">
+              <label>Full name<input id="profile-name" name="name" type="text" required minlength="2"></label>
+              <label>Email address<input id="profile-email" name="email" type="email" disabled></label>
+              <label>Phone number<input id="profile-phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></label>
+              <button class="primary-action" type="submit">Save profile changes</button>
+            </form>
+          </section>
+        </div>
+      </div>
+      <p class="demo-disclaimer">Demo account area: your profile and orders are saved in this browser only. This is not a production authentication or order-management service.</p>
+    </div>
+  </section>
+
+  <!-- Login / Sign-up modal -->
+  <div class="modal-overlay" id="auth-modal" hidden aria-hidden="true">
+    <div class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button class="modal-close" type="button" data-close-modal="auth-modal" aria-label="Close">×</button>
+      <div class="auth-art-panel">
+        <span class="auth-art-logo">Shop<span>Ease</span>.</span>
+        <div class="auth-art-orb">🛍️</div>
+        <h2>Good finds.<br><span>Great feelings.</span></h2>
+        <p>Sign in to keep your favourites close and your shopping journey organised.</p>
+        <div class="auth-art-note">💜 Smart choices, happier shopping</div>
+      </div>
+      <div class="auth-form-panel">
+        <div class="auth-mobile-brand">Shop<span>Ease</span>.</div>
+        <div class="auth-form-heading"><span class="eyebrow">WELCOME TO SHOPEASE</span><h2 id="auth-title">Welcome back!</h2><p id="auth-subtitle">Sign in to continue shopping.</p></div>
+        <div class="auth-tabs" id="auth-tabs">
+          <button class="auth-tab active" type="button" data-auth-tab="login">Login</button>
+          <button class="auth-tab" type="button" data-auth-tab="signup">Create account</button>
+        </div>
+
+        <form id="login-form" class="auth-form">
+          <label>Email address<input id="login-email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>Password<span class="password-field"><input id="login-password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button class="password-toggle" type="button" data-toggle-password="login-password" aria-label="Show password">◉</button></span></label>
+          <div class="auth-inline-row"><label class="remember-option"><input id="remember-me" type="checkbox" checked> Remember me</label><button class="text-action" type="button" id="show-reset">Forgot password?</button></div>
+          <p class="form-error" id="login-error" role="alert"></p>
+          <button class="primary-action" type="submit">Sign in <span>→</span></button>
+          <p class="auth-switch-copy">New to ShopEase? <button class="text-action" type="button" data-switch-auth="signup">Create an account</button></p>
+        </form>
+
+        <form id="signup-form" class="auth-form" hidden>
+          <label>Full name<input id="signup-name" type="text" autocomplete="name" placeholder="Your full name" minlength="2" required></label>
+          <label>Email address<input id="signup-email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>Create password<span class="password-field"><input id="signup-password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required><button class="password-toggle" type="button" data-toggle-password="signup-password" aria-label="Show password">◉</button></span></label>
+          <div class="password-strength"><span id="password-strength-bar"></span></div><small id="password-strength-text" class="strength-caption">Use 8+ characters with letters and numbers.</small>
+          <label>Confirm password<input id="signup-confirm" type="password" autocomplete="new-password" placeholder="Re-enter your password" required></label>
+          <label class="remember-option terms-option"><input id="accept-terms" type="checkbox" required> I agree to create a demo ShopEase account.</label>
+          <p class="form-error" id="signup-error" role="alert"></p>
+          <button class="primary-action" type="submit">Create my account <span>→</span></button>
+          <p class="auth-switch-copy">Already have an account? <button class="text-action" type="button" data-switch-auth="login">Login</button></p>
+        </form>
+
+        <form id="reset-form" class="auth-form" hidden>
+          <button class="back-to-login" type="button" id="back-to-login">← Back to login</button>
+          <h3>Reset demo password</h3>
+          <p class="reset-note">For this local demo only. No reset email is sent or identity verified.</p>
+          <label>Account email<input id="reset-email" type="email" placeholder="you@example.com" required></label>
+          <label>New password<input id="reset-password" type="password" minlength="8" placeholder="At least 8 characters" required></label>
+          <p class="form-error" id="reset-error" role="alert"></p>
+          <button class="primary-action" type="submit">Update demo password</button>
+        </form>
+        <p class="auth-demo-note">Demo mode · Account data stays in this browser only.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Multi-step demo checkout -->
+  <div class="modal-overlay" id="checkout-modal" hidden aria-hidden="true">
+    <div class="checkout-dialog" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <button class="modal-close" type="button" data-close-modal="checkout-modal" aria-label="Close">×</button>
+      <div class="checkout-header"><span class="eyebrow">ALMOST YOURS</span><h2 id="checkout-title">Complete your order</h2><p>Just a few steps between you and your picks.</p></div>
+      <div class="checkout-stepper"><div class="checkout-step active" data-checkout-indicator="1"><span>1</span><small>Address</small></div><i></i><div class="checkout-step" data-checkout-indicator="2"><span>2</span><small>Payment</small></div><i></i><div class="checkout-step" data-checkout-indicator="3"><span>3</span><small>Review</small></div></div>
+      <form id="checkout-address-form" class="checkout-panel">
+        <h3>Delivery details</h3>
+        <div class="checkout-fields two-column">
+          <label>Full name<input id="checkout-name" type="text" required></label>
+          <label>Phone number<input id="checkout-phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required></label>
+          <label class="field-wide">Email address<input id="checkout-email" type="email" required></label>
+          <label class="field-wide">House / street address<textarea id="checkout-address" rows="3" placeholder="Door number, street, area" required></textarea></label>
+          <label>City<input id="checkout-city" type="text" required></label>
+          <label>PIN code<input id="checkout-pin" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></label>
+        </div>
+        <p class="form-error" id="address-error" role="alert"></p>
+        <button class="primary-action" type="submit">Continue to payment <span>→</span></button>
+      </form>
+      <div id="checkout-payment-panel" class="checkout-panel" hidden>
+        <h3>Choose a demo payment method</h3>
+        <label class="payment-choice selected"><input type="radio" name="payment-method" value="Cash on Delivery" checked><span class="payment-icon">💵</span><span><strong>Cash on Delivery</strong><small>Pay when your order arrives (demo).</small></span></label>
+        <label class="payment-choice"><input type="radio" name="payment-method" value="UPI (demo)"><span class="payment-icon">📱</span><span><strong>UPI (demo)</strong><small>Simulated selection only. No payment is collected.</small></span></label>
+        <div class="checkout-actions"><button class="outline-btn" id="back-to-address" type="button">← Back</button><button class="primary-action" id="to-order-review" type="button">Review order →</button></div>
+      </div>
+      <div id="checkout-review-panel" class="checkout-panel" hidden>
+        <h3>Review your order</h3>
+        <div id="checkout-review-items" class="review-items"></div>
+        <div id="checkout-review-address" class="review-address"></div>
+        <div class="review-total"><span>Order total</span><strong id="checkout-review-total">₹0</strong></div>
+        <p class="demo-payment-warning">Demo checkout only. No real payment or delivery request will be made.</p>
+        <div class="checkout-actions"><button class="outline-btn" id="back-to-payment" type="button">← Back</button><button class="primary-action" id="place-demo-order" type="button">Place demo order ✓</button></div>
+      </div>
+      <div id="checkout-success-panel" class="checkout-panel checkout-success" hidden>
+        <div class="success-mark">✓</div><span class="eyebrow">ORDER PLACED</span><h3>Your demo order is confirmed!</h3><p id="checkout-success-id"></p><p>Your order is saved in this browser. You can see it in My Account → My Orders.</p><button class="primary-action" id="view-new-order" type="button">View my order →</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#home">Shop<span>Ease</span><small>.</small></a>
+    <p>Discover more. Compare smarter. Shop happier.</p>
+    <small>© 2026 ShopEase. Created as an e-commerce project.</small>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
